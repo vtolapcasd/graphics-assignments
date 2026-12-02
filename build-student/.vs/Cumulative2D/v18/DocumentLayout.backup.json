@@ -1,12 +1,100 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\BCA-PC09\\Desktop\\GraphicsAssignments\\build-student\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\build-student\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BAA98C30-EC08-347E-A99C-EB6EE2ED05E2}|a2.vcxproj|C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a2\\scene.vert||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAA98C30-EC08-347E-A99C-EB6EE2ED05E2}|a2.vcxproj|C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a2\\objects.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAA98C30-EC08-347E-A99C-EB6EE2ED05E2}|a2.vcxproj|C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a2\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAA98C30-EC08-347E-A99C-EB6EE2ED05E2}|a2.vcxproj|C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a2\\scene.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623D7B42-7089-35A8-8652-B641D36FE304}|a1.vcxproj|C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a1\\mesh.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "scene.vert",
+              "DocumentMoniker": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a2\\scene.vert",
+              "RelativeDocumentMoniker": "..\\student\\a2\\scene.vert",
+              "ToolTip": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a2\\scene.vert",
+              "RelativeToolTip": "..\\student\\a2\\scene.vert",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-02T08:51:47.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "scene.frag",
+              "DocumentMoniker": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a2\\scene.frag",
+              "RelativeDocumentMoniker": "..\\student\\a2\\scene.frag",
+              "ToolTip": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a2\\scene.frag",
+              "RelativeToolTip": "..\\student\\a2\\scene.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-02T08:51:46.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a2\\main.cpp",
+              "RelativeDocumentMoniker": "..\\student\\a2\\main.cpp",
+              "ToolTip": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a2\\main.cpp",
+              "RelativeToolTip": "..\\student\\a2\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-02T08:51:39.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "objects.hpp",
+              "DocumentMoniker": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a2\\objects.hpp",
+              "RelativeDocumentMoniker": "..\\student\\a2\\objects.hpp",
+              "ToolTip": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a2\\objects.hpp",
+              "RelativeToolTip": "..\\student\\a2\\objects.hpp",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAUwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-02T08:38:16.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "mesh.hpp",
+              "DocumentMoniker": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a1\\mesh.hpp",
+              "RelativeDocumentMoniker": "..\\student\\a1\\mesh.hpp",
+              "ToolTip": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a1\\mesh.hpp",
+              "RelativeToolTip": "..\\student\\a1\\mesh.hpp",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-02T05:50:23.706Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

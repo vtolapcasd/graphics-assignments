@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "a1.dir\\Debug\\mesh.obj",
+            "outputs": [
+                "a1.dir\\Debug\\mesh.hpp.obj.dt.module.json",
+                "a1.dir\\Debug\\mesh.hpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
