@@ -3,13 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\build-student\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9F120141-00F0-305B-B817-FBA4BB7FD273}|a3.vcxproj|C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a3\\scene.vert||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{5509AD41-83DA-3866-915A-E67FBB146724}|a4.vcxproj|C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a4\\texture.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9F120141-00F0-305B-B817-FBA4BB7FD273}|a3.vcxproj|C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a3\\camera.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9F120141-00F0-305B-B817-FBA4BB7FD273}|a3.vcxproj|C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a3\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{5509AD41-83DA-3866-915A-E67FBB146724}|a4.vcxproj|C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a4\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,41 +20,28 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "main.cpp",
-              "DocumentMoniker": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a3\\main.cpp",
-              "RelativeDocumentMoniker": "..\\student\\a3\\main.cpp",
-              "ToolTip": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a3\\main.cpp",
-              "RelativeToolTip": "..\\student\\a3\\main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a4\\main.cpp",
+              "RelativeDocumentMoniker": "..\\student\\a4\\main.cpp",
+              "ToolTip": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a4\\main.cpp",
+              "RelativeToolTip": "..\\student\\a4\\main.cpp",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-09T06:20:53.184Z",
+              "WhenOpened": "2026-12-09T06:55:29.671Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "scene.vert",
-              "DocumentMoniker": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a3\\scene.vert",
-              "RelativeDocumentMoniker": "..\\student\\a3\\scene.vert",
-              "ToolTip": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a3\\scene.vert",
-              "RelativeToolTip": "..\\student\\a3\\scene.vert",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-09T06:20:42.778Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "camera.hpp",
-              "DocumentMoniker": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a3\\camera.hpp",
-              "RelativeDocumentMoniker": "..\\student\\a3\\camera.hpp",
-              "ToolTip": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a3\\camera.hpp",
-              "RelativeToolTip": "..\\student\\a3\\camera.hpp",
-              "ViewState": "AgIAAIQAAAAAAAAAAAAcwIsAAAASAAAAAAAAAA==",
+              "Title": "texture.hpp",
+              "DocumentMoniker": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a4\\texture.hpp",
+              "RelativeDocumentMoniker": "..\\student\\a4\\texture.hpp",
+              "ToolTip": "C:\\Users\\BCA-PC09\\Desktop\\kdh-2d graphics\\graphics-assignments\\student\\a4\\texture.hpp",
+              "RelativeToolTip": "..\\student\\a4\\texture.hpp",
+              "ViewState": "AgIAABkAAAAAAAAAAAAswCgAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-09T06:20:35.142Z",
+              "WhenOpened": "2026-12-09T06:43:36.065Z",
               "EditorCaption": ""
             }
           ]

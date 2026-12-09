@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "a4.dir\\Debug\\texture.obj",
+            "outputs": [
+                "a4.dir\\Debug\\texture.hpp.obj.dt.module.json",
+                "a4.dir\\Debug\\texture.hpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
