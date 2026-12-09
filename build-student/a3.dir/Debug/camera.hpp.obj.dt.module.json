@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "a3.dir\\Debug\\camera.obj",
+            "outputs": [
+                "a3.dir\\Debug\\camera.hpp.obj.dt.module.json",
+                "a3.dir\\Debug\\camera.hpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
